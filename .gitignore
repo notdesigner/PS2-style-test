@@ -1,0 +1,7 @@
+node_modules/
+.vercel/
+.env*
+.cache/
+.checks/
+.DS_Store
+*.log

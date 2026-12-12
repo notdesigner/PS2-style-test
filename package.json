@@ -1,0 +1,20 @@
+{
+  "name": "ps2-style-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node src/forest/check.mjs",
+    "check:plants": "node build.mjs --inspect && node src/forest/collision.mjs",
+    "rebuild:plants": "node build.mjs --raw && node src/forest/collision.mjs --solve && node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0",
+    "three-mesh-bvh": "0.9.2"
+  }
+}

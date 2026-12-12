@@ -1,0 +1,4 @@
+*.glb binary
+*.png binary
+index.html -text
+src/tpose/page.html -text
